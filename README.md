@@ -45,10 +45,10 @@ An online shop for small Christmas gift boxes with a candle, a notebook, a pen, 
 | [WooCommerce](https://woocommerce.com/) | 11.4.1 | Products, cart, checkout and orders |
 | [Blocksy](https://creativethemes.com/blocksy/) | 2.1.66 | Main theme, with our own child theme on top |
 | [GSAP](https://gsap.com/) | 3.15.1 | Homepage animation (with ScrollTrigger and SplitText) |
-| WooCommerce Stripe Gateway | 11.3.0 | Cards and Apple Pay (not connected yet) |
-| WooCommerce PayPal Payments | 4.2.3 | PayPal (not connected yet) |
+| WooCommerce Stripe Gateway | 11.3.0 | Cards and Apple Pay |
+| WooCommerce PayPal Payments | 4.2.3 | PayPal |
 | Newsreader and Ysabeau | | Fonts |
-| [Local](https://localwp.com/) | | Running the shop on a computer |
+
 
 ## Install
 
@@ -80,7 +80,7 @@ You now have the theme and the shop's rules, but an empty shop. To get the compl
 | [`style.css`](wp-content/themes/quatro-pausas/style.css) | Colours, layout and animation timings |
 | [`js/caixa.js`](wp-content/themes/quatro-pausas/js/caixa.js) | The gift box animation on the homepage |
 | [`wp-content/plugins/quatro-pausas-loja/`](wp-content/plugins/quatro-pausas-loja/) | The rules of the shop |
-| [`quatro-pausas-loja.php`](wp-content/plugins/quatro-pausas-loja/quatro-pausas-loja.php) | Price without delivery, versions, filters and NIF |
+| [`quatro-pausas-loja.php`](wp-content/plugins/quatro-pausas-loja/quatro-pausas-loja.php) | Price |
 | [`orcamento.php`](wp-content/plugins/quatro-pausas-loja/orcamento.php) | Quote form for companies |
 | [`devolucoes.php`](wp-content/plugins/quatro-pausas-loja/devolucoes.php) | Online returns and the return information in emails |
 | [`textos.php`](wp-content/plugins/quatro-pausas-loja/textos.php) | Portuguese words used by the shop |
@@ -105,4 +105,3 @@ You now have the theme and the shop's rules, but an empty shop. To get the compl
 | Quote requests | Pedidos de empresas |
 | Return requests | Devoluções |
 
-Passwords, the database, logs and customer files are never uploaded. The [`.gitignore`](.gitignore) file keeps them out.
