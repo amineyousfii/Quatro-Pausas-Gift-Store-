@@ -31,10 +31,6 @@ An online shop for small Christmas gift boxes with a candle, a notebook, a pen, 
 
 - A quote form. Each request is saved in the WordPress dashboard and sent by email.
 
-**Privacy**
-
-- Fonts are stored in the theme, so nothing is loaded from Google Fonts.
-- No statistics or advertising cookies.
 
 ## Built with
 
