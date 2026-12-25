@@ -1,0 +1,21 @@
+# Private: passwords and security keys
+wp-config.php
+.env*
+*.sql
+*.sql.*
+*.log
+
+# Shop logs and protected files (can hold customer details)
+wp-content/uploads/wc-logs/
+wp-content/uploads/woocommerce_uploads/
+wp-content/debug.log
+
+# Only for this computer
+local-xdebuginfo.php
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/cache/
+wp-content/plugins/novamira/
+wp-content/novamira-sandbox/
+Thumbs.db
+desktop.ini

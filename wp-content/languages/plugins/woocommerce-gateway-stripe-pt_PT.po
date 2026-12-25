@@ -1,0 +1,529 @@
+# Translation of Plugins - WooCommerce Stripe Payment Gateway - Stable (latest release) in Portuguese (Portugal)
+# This file is distributed under the same license as the Plugins - WooCommerce Stripe Payment Gateway - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-07-03 13:32:09+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: pt\n"
+"Project-Id-Version: Plugins - WooCommerce Stripe Payment Gateway - Stable (latest release)\n"
+
+#: includes/payment-methods/class-wc-stripe-upe-payment-method-oc.php:111
+msgid "Payment options"
+msgstr "Opções de pagamento"
+
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:151
+#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:1111
+msgid "Save payment information to my account for future purchases."
+msgstr "Guardar informações de pagamento para compras futuras."
+
+#: includes/compat/trait-wc-stripe-subscriptions.php:1170
+msgid "Invalid customer ID. A valid \"Stripe Customer ID\" must begin with \"cus_\"."
+msgstr "ID de cliente inválido. Um \"Stripe Customer ID\" válido tem de começar por \"cus_\"."
+
+#: includes/compat/trait-wc-stripe-subscriptions.php:1167
+msgid "A \"Stripe Customer ID\" value is required."
+msgstr "O valor \"Stripe Customer ID\" é obrigatório."
+
+#: includes/class-wc-stripe-helper.php:351
+msgid "The billing country is not accepted by Sofort. Please try another country."
+msgstr "O país de facturação não é aceite pelo Sofort. Por favor tente outro país."
+
+#: includes/class-wc-stripe-helper.php:341
+msgid "The card's security code is incomplete."
+msgstr "O código de segurança do cartão está incompleto."
+
+#: includes/class-wc-stripe-helper.php:340
+msgid "The card number is incomplete."
+msgstr "O número do cartão está incompleto."
+
+#: includes/class-wc-stripe-helper.php:342
+msgid "The card's expiration date is incomplete."
+msgstr "A data de validade está incompleta."
+
+#: includes/class-wc-stripe-helper.php:347
+msgid "The card's expiration year is in the past"
+msgstr "O ano de validade do cartão é no passado"
+
+#: includes/admin/stripe-settings.php:160
+msgid "Select the button type you would like to show."
+msgstr "Seleccione o tipo de botão que deseja mostrar."
+
+#: includes/admin/class-wc-stripe-admin-notices.php:939
+msgid "Action failed. Please refresh the page and retry."
+msgstr "Acção falhou. Por favor recarregue a página e tente de novo."
+
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:949
+msgid "OR"
+msgstr "OU"
+
+#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:591
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:545
+msgid "Pending"
+msgstr "Pendente"
+
+#: includes/admin/stripe-settings.php:165 build/express-checkout-settings.js:9
+msgid "Buy"
+msgstr "Comprar"
+
+#: includes/admin/stripe-settings.php:158
+msgid "Button Type"
+msgstr "Tipo de botão"
+
+#: includes/class-wc-stripe.php:830
+msgid "Stripe Alipay"
+msgstr "Stripe Alipay"
+
+#: includes/admin/stripe-settings.php:112
+msgid "Inline Credit Card Form"
+msgstr "Formulário de cartão de crédito em linha única"
+
+#. translators: last 4 digits of IBAN account
+#: includes/payment-tokens/class-wc-stripe-sepa-payment-token.php:51
+msgid "SEPA IBAN ending in %s"
+msgstr "IBAN SEPA a terminar em %s"
+
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2721
+msgid "Please enter your IBAN account name."
+msgstr "Por favor digite o nome da sua conta IBAN."
+
+#: includes/class-wc-stripe-webhook-handler.php:1051
+msgid "This payment was cancelled."
+msgstr "Este pagamento foi cancelado."
+
+#: includes/admin/stripe-settings.php:185
+msgid "Button Height"
+msgstr "Altura do botão"
+
+#: includes/admin/stripe-settings.php:114
+msgid "Choose the style you want to show for your credit card form. When unchecked, the credit card form will display separate credit card number field, expiry date field and cvc field."
+msgstr "Escolha o estilo com o qual quer mostrar o formulário do cartão de crédito. Com a opção inactiva o formulário apresentará campos separados para número do cartão, data de validade e código CVC de segurança."
+
+#: includes/payment-methods/class-wc-stripe-upe-payment-method-sepa.php:83
+#: includes/payment-methods/class-wc-stripe-upe-payment-method-sepa.php:86
+#: build/upe-settings.js:28
+msgid "SEPA Direct Debit"
+msgstr "Débito Directo SEPA"
+
+#: includes/class-wc-stripe.php:831
+msgid "Stripe SEPA Direct Debit"
+msgstr "Stripe Débito Directo SEPA"
+
+#: includes/payment-tokens/class-wc-stripe-payment-tokens.php:654
+msgid "SEPA IBAN"
+msgstr "IBAN SEPA"
+
+#: includes/admin/stripe-settings.php:178 build/express-checkout-settings.js:9
+msgid "Dark"
+msgstr "Escuro"
+
+#: includes/admin/stripe-settings.php:166 build/express-checkout-settings.js:9
+msgid "Donate"
+msgstr "Doar"
+
+#: includes/admin/stripe-settings.php:187
+msgid "Enter the height you would like the button to be in pixels. Width will always be 100%."
+msgstr "Digite a altura que deseja que o botão tenha em pixeis. A largura será sempre 100%."
+
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2722
+msgid "Please enter your IBAN account number."
+msgstr "Por favor digite o número da sua conta IBAN."
+
+#: includes/class-wc-stripe.php:829
+msgid "Stripe P24"
+msgstr "Stripe P24"
+
+#: includes/class-wc-stripe.php:825
+msgid "Stripe Bancontact"
+msgstr "Stripe Bancontact"
+
+#: includes/admin/class-wc-stripe-privacy.php:50
+#: includes/compat/trait-wc-stripe-subscriptions.php:1465
+#: includes/compat/trait-wc-stripe-subscriptions.php:1513
+#: includes/compat/trait-wc-stripe-subscriptions.php:1520
+#: includes/compat/trait-wc-stripe-subscriptions.php:1582
+msgid "N/A"
+msgstr "N/D"
+
+#. translators: error message
+#. translators: localized Stripe error message
+#: includes/class-wc-stripe-order-handler.php:305
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3303
+msgid "Stripe payment failed: %s"
+msgstr "O pagamento Stripe falhou: %s"
+
+#: includes/class-wc-stripe-helper.php:355
+#: includes/class-wc-stripe-order-handler.php:194
+msgid "Unable to process this payment, please try again or use alternative method."
+msgstr "Não foi possível processar este pagamento, por favor tente de novo ou utilize um método alternativo."
+
+#: includes/admin/stripe-settings.php:172
+msgid "Button Theme"
+msgstr "Tema do botão"
+
+#: includes/class-wc-stripe-customer.php:855
+msgid "Unable to add payment source."
+msgstr "Não foi possível adicionar origem de pagamento."
+
+#: includes/admin/stripe-settings.php:179 build/express-checkout-settings.js:9
+msgid "Light"
+msgstr "Claro"
+
+#: includes/admin/stripe-settings.php:180
+msgid "Light-Outline"
+msgstr "Claro com moldura"
+
+#: includes/payment-methods/class-wc-stripe-upe-payment-method-bancontact.php:46
+#: build/amazon-pay-settings.js:3 build/express-checkout-settings.js:3
+#: build/link-settings.js:3 build/payment-gateways.js:3 build/upe-settings.js:3
+#: build/upe-settings.js:28
+msgid "Bancontact"
+msgstr "Bancontact"
+
+#: includes/class-wc-stripe-webhook-handler.php:1152
+msgid "Refunded via Stripe Dashboard"
+msgstr "Reembolsado via Dashboard do Stripe"
+
+#: includes/class-wc-stripe-webhook-handler.php:1007
+msgid "This payment failed to clear."
+msgstr "Este pagamento falhou ao ser concluído."
+
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:544
+msgid "customer_name"
+msgstr "customer_name"
+
+#: includes/payment-methods/class-wc-stripe-upe-payment-method-alipay.php:74
+#: includes/payment-methods/class-wc-stripe-upe-payment-method-alipay.php:89
+#: build/amazon-pay-settings.js:3 build/express-checkout-settings.js:3
+#: build/link-settings.js:3 build/payment-gateways.js:3 build/upe-settings.js:3
+#: build/upe-settings.js:28
+msgid "Alipay"
+msgstr "Alipay"
+
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:613
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:627
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:670
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:678
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:784
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1254
+#: includes/class-wc-stripe-intent-controller.php:1140
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3409
+msgid "Payment processing failed. Please retry."
+msgstr "Falhou ao processar o pagamento. Por favor tente de novo."
+
+#: includes/admin/stripe-settings.php:93
+msgid "Webhook Endpoints"
+msgstr "Webhook Endpoints"
+
+#. translators: transaction id
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:745
+#: includes/class-wc-stripe-webhook-handler.php:1569
+msgid "Stripe charge awaiting payment: %s."
+msgstr "Cobrança Stripe a aguardar pagamento: %s"
+
+#. translators: 1) blog name 2) order number
+#: includes/class-wc-stripe-helper.php:296
+msgid "%1$s - Order %2$s"
+msgstr "%1$s - Encomenda #%2$s"
+
+#. translators: 1) amount (including currency symbol) 2) transaction id 3)
+#. refund message
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1548
+msgid "Refunded %1$s - Refund ID: %2$s - Reason: %3$s"
+msgstr "Reembolsado %1$s - Refund ID: %2$s - Razão: %3$s"
+
+#: includes/agentic-commerce/class-wc-stripe-agentic-commerce-tax-calculator.php:162
+#: includes/class-wc-stripe-helper.php:2520
+#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:576
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:359
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:394
+#: build/express-checkout.js:1 build/upe-blocks.js:1
+msgid "Tax"
+msgstr "Imposto"
+
+#: includes/class-wc-stripe-helper.php:2528
+#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:584
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:402
+#: build/express-checkout.js:1 build/upe-blocks.js:1
+msgid "Shipping"
+msgstr "Envio"
+
+#: includes/class-wc-stripe-helper.php:2536
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:366
+#: build/express-checkout.js:1 build/upe-blocks.js:1
+msgid "Discount"
+msgstr "Desconto"
+
+#: includes/class-wc-stripe-helper.php:2504
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:340
+msgid "Subtotal"
+msgstr "Subtotal"
+
+#: includes/admin/stripe-settings.php:119
+msgid "Statement Descriptor"
+msgstr "Descrição no extracto"
+
+#. translators: Do not translate the [option] placeholder
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:240
+msgid "Unknown shipping option \"[option]\"."
+msgstr "Opção de envio desconhecida \"[option]\"."
+
+#: includes/admin/class-wc-stripe-admin-notices.php:943
+msgid "Cheatin&#8217; huh?"
+msgstr "Enganou-se?"
+
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:545
+msgid "customer_email"
+msgstr "customer_email"
+
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1401
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1419
+msgid "Unable to find shipping method for address."
+msgstr "Não foi possível encontrar um método de envio para a morada."
+
+#: includes/admin/stripe-settings.php:152
+msgid "If enabled, users will be able to pay using Apple Pay or Chrome Payment Request if supported by the browser."
+msgstr "Se activa, os utilizadores poderão pagar com Apple Pay ou Chrome Payment Request, se o navegador suportar."
+
+#: includes/admin/stripe-settings.php:174
+msgid "Select the button theme you would like to show."
+msgstr "Seleccione o tema do botão que deseja mostrar."
+
+#: includes/class-wc-stripe-apple-pay-registration.php:147
+msgid "Unable to register domain - missing secret key."
+msgstr "Não foi possível registar o domínio - chave secreta em falta."
+
+#. translators: error message
+#: includes/class-wc-stripe-apple-pay-registration.php:172
+#: includes/class-wc-stripe-apple-pay-registration.php:185
+#: includes/class-wc-stripe-apple-pay-registration.php:205
+msgid "Unable to register domain - %s"
+msgstr "Não foi possível registar o domínio - %s"
+
+#: includes/class-wc-stripe-helper.php:335
+msgid "The card number is not a valid credit card number."
+msgstr "O número não é um número de cartão de crédito válido."
+
+#: includes/class-wc-stripe-helper.php:336
+msgid "The card's expiration month is invalid."
+msgstr "O mês de validade do cartão é inválido."
+
+#: includes/class-wc-stripe-helper.php:337
+msgid "The card's expiration year is invalid."
+msgstr "O ano de validade do cartão é inválido."
+
+#: includes/class-wc-stripe-helper.php:338
+msgid "The card's security code is invalid."
+msgstr "O código de segurança do cartão é inválido."
+
+#: includes/class-wc-stripe-helper.php:339
+msgid "The card number is incorrect."
+msgstr "O número do cartão está incorreto."
+
+#: includes/class-wc-stripe-helper.php:343
+msgid "The card has expired."
+msgstr "O cartão expirou."
+
+#: includes/class-wc-stripe-helper.php:345
+msgid "The card's zip code failed validation."
+msgstr "A verificação do código postal do cartão falhou."
+
+#: includes/class-wc-stripe-helper.php:348
+msgid "The card was declined."
+msgstr "O cartão foi recusado."
+
+#: includes/class-wc-stripe-helper.php:349
+msgid "There is no card on a customer that is being charged."
+msgstr "Não existe um cartão no cliente que está a ser cobrado."
+
+#: includes/class-wc-stripe-helper.php:350
+msgid "An error occurred while processing the card."
+msgstr "Ocorreu um erro ao processar o cartão."
+
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:238
+msgid "Sorry, we're not accepting prepaid cards at this time."
+msgstr "Lamentamos mas não aceitamos cartões pré-pagos de momento."
+
+#. translators: 1) int version 2) int version
+#: includes/admin/class-wc-stripe-admin-notices.php:357
+msgid "WooCommerce Stripe - The minimum PHP version required for this plugin is %1$s. You are running %2$s."
+msgstr "WooCommerce Stripe - A versão mínima do PHP obrigatória para este plugin é %1$s. Está a usar %2$s."
+
+#: includes/admin/class-wc-stripe-admin-notices.php:375
+msgid "WooCommerce Stripe - cURL is not installed."
+msgstr "WooCommerce Stripe - cURL não está instalado."
+
+#: includes/class-wc-stripe-helper.php:344
+msgid "The card's security code is incorrect."
+msgstr "O código de segurança do cartão está incorrecto."
+
+#. Plugin URI of the plugin
+#: woocommerce-gateway-stripe.php
+msgid "https://wordpress.org/plugins/woocommerce-gateway-stripe/"
+msgstr "https://wordpress.org/plugins/woocommerce-gateway-stripe/"
+
+#. Plugin Name of the plugin
+#: woocommerce-gateway-stripe.php
+msgid "WooCommerce Stripe Gateway"
+msgstr "Plataforma do Stripe para o WooCommerce"
+
+#: includes/class-wc-stripe.php:718
+msgid "Support"
+msgstr "Suporte"
+
+#: includes/class-wc-stripe.php:701 build/amazon-pay-settings.js:10
+#: build/express-checkout-settings.js:9 build/link-settings.js:9
+#: build/upe-settings.js:30
+msgid "Settings"
+msgstr "Configurações"
+
+#. translators: 1) amount (including currency symbol)
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:423
+#: includes/class-wc-stripe-order-helper.php:1610
+msgid "Sorry, the minimum allowed order total is %1$s to use this payment method."
+msgstr "Lamentamos, mas o total mínimo do pedido permitido é %1$s para utilizar este método de pagamento."
+
+#: includes/compat/trait-wc-stripe-subscriptions.php:566
+msgid "Customer not found"
+msgstr "Cliente não encontrado"
+
+#. translators: error message
+#: includes/compat/trait-wc-stripe-pre-orders.php:324
+msgid "Stripe Transaction Failed (%s)"
+msgstr "Falha na transacção Stripe (%s)"
+
+#. translators: 1) card brand 2) last 4 digits
+#: includes/compat/trait-wc-stripe-subscriptions.php:1512
+#: includes/compat/trait-wc-stripe-subscriptions.php:1541
+msgid "Via %1$s card ending in %2$s"
+msgstr "Via cartão %1$s terminado em %2$s"
+
+#. Author of the plugin
+#: woocommerce-gateway-stripe.php includes/admin/class-wc-stripe-privacy.php:23
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:220
+msgid "Stripe"
+msgstr "Stripe"
+
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2679
+msgid "Please accept the terms and conditions first"
+msgstr "Por favor, aceite os termos e condições"
+
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2680
+msgid "Please fill in required checkout fields first"
+msgstr "Por favor, preencha todos os campos obrigatórios"
+
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1132
+msgid "Invalid payment method. Please input a new card number."
+msgstr "Método de pagamento inválido. Por favor insira um novo número de cartão."
+
+#: includes/class-wc-stripe-order-handler.php:236
+#: includes/class-wc-stripe-webhook-handler.php:594
+msgid "This card is no longer available and has been removed."
+msgstr "Este cartão já não está disponível e foi removido."
+
+#. translators: transaction id
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:775
+#: includes/class-wc-stripe-order-handler.php:446
+msgid "Stripe charge complete (Charge ID: %s)"
+msgstr "Pagamento Stripe completo! (Charge ID: %s)"
+
+#: includes/admin/stripe-settings.php:32
+msgid "Enable/Disable"
+msgstr "Activar/Desactivar"
+
+#: includes/admin/stripe-settings.php:33 build/upe-settings.js:6
+msgid "Enable Stripe"
+msgstr "Activar Stripe"
+
+#: includes/admin/stripe-settings.php:39
+msgid "Title"
+msgstr "Título"
+
+#: includes/admin/stripe-settings.php:42
+msgid "Credit Card (Stripe)"
+msgstr "Cartão de crédito (Stripe)"
+
+#: includes/admin/stripe-settings.php:46
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3895
+#: build/upe-settings.js:30
+msgid "Description"
+msgstr "Descrição"
+
+#: includes/admin/stripe-settings.php:49
+msgid "Pay with your credit card via Stripe."
+msgstr "Pague com seu cartão de crédito através do Stripe."
+
+#: includes/admin/stripe-settings.php:57 build/upe-settings.js:6
+msgid "Test mode"
+msgstr "Modo de teste"
+
+#: includes/admin/stripe-settings.php:60
+msgid "Place the payment gateway in test mode using test API keys."
+msgstr "Coloca o gateway de pagamento em modo de teste usando as chaves API de teste."
+
+#: includes/admin/stripe-settings.php:72
+msgid "Test Secret Key"
+msgstr "Test Secret Key"
+
+#: includes/admin/stripe-settings.php:65
+msgid "Test Publishable Key"
+msgstr "Test Publishable Key"
+
+#: includes/admin/stripe-settings.php:86
+msgid "Live Secret Key"
+msgstr "Live Secret Key"
+
+#: includes/admin/stripe-settings.php:79
+msgid "Live Publishable Key"
+msgstr "Live Publishable Key"
+
+#: includes/admin/stripe-settings.php:133
+msgid "Capture"
+msgstr "Capturar"
+
+#: includes/admin/stripe-settings.php:134
+msgid "Capture charge immediately"
+msgstr "Capturar pagamento imediatamente"
+
+#: includes/admin/stripe-settings.php:260
+msgid "Logging"
+msgstr "Registo de depuração"
+
+#: includes/admin/stripe-settings.php:261 build/upe-settings.js:4
+msgid "Log debug messages"
+msgstr "Activar registo de eventos"
+
+#: includes/admin/stripe-settings.php:263
+msgid "Save debug messages to the WooCommerce System Status log."
+msgstr "Guardar mensagens de depuração no registo de estado do sistema do WooCommerce."
+
+#: includes/class-wc-stripe.php:717
+msgid "Docs"
+msgstr "Documentação"
+
+#: includes/admin/stripe-settings.php:58
+msgid "Enable Test Mode"
+msgstr "Activar modo de teste"
+
+#. translators: error message
+#: includes/class-wc-stripe-order-handler.php:389
+#: includes/class-wc-stripe-order-handler.php:404
+#: includes/class-wc-stripe-order-handler.php:420
+#: includes/class-wc-stripe-order-handler.php:435
+msgid "Unable to capture charge! %s"
+msgstr "Não foi possível capturar o pagamento! %s"
+
+#: includes/compat/trait-wc-stripe-pre-orders.php:218
+msgid "Unable to store payment details. Please try again."
+msgstr "Não foi possível armazenar os detalhes de pagamento. Por favor, tente novamente."
+
+#: includes/admin/stripe-settings.php:48
+msgid "This controls the description which the user sees during checkout."
+msgstr "Isto controla a descrição que o utilizador vê ao finalizar a compra."
+
+#: includes/admin/stripe-settings.php:41
+msgid "This controls the title which the user sees during checkout."
+msgstr "Isto controla o título que o utilizador vê ao finalizar a compra."
